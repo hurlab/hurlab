@@ -427,5 +427,30 @@
       "publications": [],
       "relatedAreas": []
     }
+  },
+  {
+    "name": "Zoom Transcript Cleaner",
+    "description": "Strips timecodes, cue numbers, and VTT/SRT metadata from Zoom transcripts and returns one clean text file.",
+    "version": "v1.0.0",
+    "updated": "2026-06-26",
+    "category": "Research Support",
+    "status": "available",
+    "url": "https://hurlab.med.und.edu/zoom-transcript-cleaner/",
+    "github": null,
+    "language": "Python",
+    "images": [{"src": "Images/tools/zoom-transcript-cleaner/zoom-transcript-cleaner.jpg", "caption": "Zoom Transcript Cleaner upload page"}],
+    "details": {
+      "longDescription": "Zoom Transcript Cleaner turns exported meeting transcripts into readable plain text. Upload one or more Zoom audio transcripts (.vtt, .srt, or .txt) and, optionally, the Zoom AI-generated meeting summary as a file or pasted text; the tool removes timecodes, cue numbers, and WEBVTT boilerplate and downloads everything as a single cleaned_bundle.txt, ready for reading or for summarization with an AI assistant. The same cleaning is available to scripts through a REST API and to AI agents as an MCP tool.",
+      "features": [
+        "Drag-and-drop upload of multiple .vtt, .srt, or .txt transcripts",
+        "Removes timecodes, cue numbers, and WEBVTT metadata",
+        "Optional Zoom summary, attached as a file or pasted as text",
+        "One-click download of a single cleaned text bundle",
+        "REST API (POST api/clean) returning JSON",
+        "MCP tool clean_transcript for AI agents"
+      ],
+      "publications": [],
+      "relatedAreas": []
+    }
   }
 ]
